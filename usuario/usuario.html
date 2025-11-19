@@ -1,0 +1,17 @@
+<div class="container">
+    <div class="row">
+        <label for="SelectUser">seleccione un usuario</label>
+        <select id="SelectUser" [(ngModel)]="usuaS">
+            <option value="administrador">administrador</option>
+            <option value="editor">editor</option>
+            <option value="lector">lector</option>
+        </select>
+    </div>
+    <div class="row">
+        <div [ngSwitch]="usuaS">
+            <span *ngSwitchCase="'administrador'">tienes acceso completo a todas las funciones</span>
+            <span *ngSwitchCase="'editor'">puedes editar el contenido, pero no gestionar usuarios</span>
+            <span *ngSwitchCase="'lector'">solo puedes ver el contenido</span>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,17 @@
+<div class="container">
+    <div class="row">
+        <label for="SelectGrade">select a grade</label>
+        <select id="SelectGrade" [(ngModel)]="gradeS">
+            <option value="plan basico">plan basico</option>
+            <option value="plan estandar">plan estandar</option>
+            <option value="plan premium">plan premium</option>
+        </select>
+    </div>
+    <div class="row">
+        <div [ngSwitch]="gradeS">
+            <span *ngSwitchCase="'plan basico'">$200.000. Incluye un alcance diario de 100 videos sin anuncios.</span>
+            <span *ngSwitchCase="'plan estandar'">$400.000. Incluye un alcance diario de 200 videos sin anuncios y permite escuchar música en segundo plano.</span>
+            <span *ngSwitchCase="'plan premium'">$600.000. Incluye un alcance diario ilimitado de videos sin anuncios, permite escuchar música en segundo plano y acceso a contenido exclusivo.</span>
+        </div>
+    </div>
+</div>

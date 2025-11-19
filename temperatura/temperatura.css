@@ -1,0 +1,23 @@
+.container {
+	max-width: 520px;
+	padding: 16px;
+	background: #18c9ff;
+	border: 1px solid #c7f3d1;
+	border-radius: 6px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+select {
+	padding: 8px;
+	border: 1px solid #bfe9c5;
+	border-radius: 4px;
+}
+
+.container .info {
+	display: block;
+	margin-top: 10px;
+	padding: 8px;
+	background: #ffffff;
+	border-radius: 4px;
+	border: 1px solid #e6f5ea;
+}
